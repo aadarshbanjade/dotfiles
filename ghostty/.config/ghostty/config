@@ -1,24 +1,26 @@
-font-size = 18
-# font-family = "Fira Code Nerd Font Mono"
-# font-family = "Cascadia Code"
-# font-family = "IBM Plex Mono"
+font-size = 19
+mouse-hide-while-typing = true
 font-thicken
 # font-thicken-strength = 0
 macos-titlebar-style = "hidden"
 # macos-titlebar-proxy-icon = "hidden"
 macos-window-shadow = false
-# theme = "gruvbox_material"
-theme = dark: "catppuccin-macchiato.conf", light: "catppuccin-frappe.conf"
+# window-decoration = none
+# theme = dark: "tokyonight_night", light: "tokyonight-storm"
+theme = "IR_Black"
+# theme = dark: "tokyonight_moon", light: "tokyonight-day"
 # theme = dark:"rose-pine", light: "rose-pine-dawn"
-# theme = dark:"catppuccin-macchiato.conf", light: "catppuccin-frappe.conf"
-# theme = dark: "solarized_osaka_dark", light: "solarized_osaka_light"
-# theme = dark: "everforest-dark-medium.ghostty", light: "everforest-light-hard.ghostty"
-# adjust-cell-height = 20
-# adjust-cursor-height = 20
+# theme = dark:"catppuccin-mocha.conf", light: "catppuccin-macchiato.conf"
+# theme = dark:"catppuccin-macchiato.conf", light: "catppuccin-latte.conf"
+adjust-cell-height = 12%
+adjust-cursor-height = 12%
 # theme = nord
 
-# background-opacity = 0.9
-# background-blur = 20
+background-opacity = 0.6
+background-blur = 20
+# set cursor to contrast black blur theme
+cursor-color =  #C0CAF5
+cursor-text = #1D2128
 # cursor-color =  #616d80
 # cursor-text = #89aae0
 

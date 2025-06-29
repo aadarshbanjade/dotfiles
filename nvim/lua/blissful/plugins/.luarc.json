@@ -1,7 +1,0 @@
-{
-    "diagnostics.disable": [
-        "missing-fields",
-        "unused-local",
-        "undefined-doc-name"
-    ]
-}

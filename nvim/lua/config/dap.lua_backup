@@ -1,0 +1,61 @@
+local dap = require("dap")
+
+-- Adapter for Node.js backend (pwa-node)
+dap.adapters["pwa-node"] = {
+  type = "server",
+  host = "localhost",
+  port = "${port}",
+  executable = {
+    command = "node",
+    args = {
+      vim.fn.stdpath("data") .. "/mason/packages/js-debug-adapter/js-debug/src/dapDebugServer.js",
+      "${port}",
+    },
+  },
+}
+
+-- Adapter for Chrome frontend (pwa-chrome)
+dap.adapters["pwa-chrome"] = {
+  type = "server",
+  host = "localhost",
+  port = "${port}",
+  executable = {
+    command = "node",
+    args = {
+      vim.fn.stdpath("data") .. "/mason/packages/js-debug-adapter/js-debug/src/dapDebugServer.js",
+      "${port}",
+    },
+  },
+}
+
+-- Node.js debugging configurations (JavaScript/TypeScript backend)
+dap.configurations.javascript = {
+  {
+    type = "pwa-node",
+    request = "launch",
+    name = "Launch Node.js",
+    program = "${file}",
+    cwd = "${workspaceFolder}",
+  },
+  {
+    type = "pwa-node",
+    request = "attach",
+    name = "Attach to Node.js process",
+    processId = require("dap.utils").pick_process,
+  },
+}
+
+dap.configurations.typescript = dap.configurations.javascript
+
+-- Chrome debugging configurations (JavaScript React/TypeScript React frontend)
+dap.configurations.javascriptreact = {
+  {
+    type = "pwa-chrome",
+    request = "launch",
+    name = "Launch Chrome against localhost",
+    url = "http://localhost:5173", -- Change if your frontend runs on another port
+    webRoot = "${workspaceFolder}",
+  },
+}
+
+dap.configurations.typescriptreact = dap.configurations.javascriptreact
