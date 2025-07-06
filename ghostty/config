@@ -1,26 +1,29 @@
 font-size = 19
 mouse-hide-while-typing = true
 font-thicken
+font-family = "Monaspace Neon Var"
 # font-thicken-strength = 0
 macos-titlebar-style = "hidden"
+
 # macos-titlebar-proxy-icon = "hidden"
 macos-window-shadow = false
 # window-decoration = none
 # theme = dark: "tokyonight_night", light: "tokyonight-storm"
-theme = "IR_Black"
+# theme = "IR_Black"
+# theme = "tokyonight-storm"
 # theme = dark: "tokyonight_moon", light: "tokyonight-day"
-# theme = dark:"rose-pine", light: "rose-pine-dawn"
+theme = dark:"rose-pine", light: "rose-pine-dawn"
 # theme = dark:"catppuccin-mocha.conf", light: "catppuccin-macchiato.conf"
 # theme = dark:"catppuccin-macchiato.conf", light: "catppuccin-latte.conf"
-adjust-cell-height = 12%
-adjust-cursor-height = 12%
+# theme = dark: "catppuccin-frappe.conf", light: "catppuccin-latte.conf"
+adjust-cell-height = 20%
+adjust-cursor-height = 20%
 # theme = nord
 
-background-opacity = 0.6
-background-blur = 20
+# background-opacity = 0.6
+# background-blur = 20
 # set cursor to contrast black blur theme
-cursor-color =  #C0CAF5
-cursor-text = #1D2128
+# cursor-color =  #C0CAF5
+# cursor-text = #1D2128
 # cursor-color =  #616d80
 # cursor-text = #89aae0
-
